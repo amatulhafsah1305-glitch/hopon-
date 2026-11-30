@@ -1,0 +1,31 @@
+{
+  "routes": [
+    { "id": "216", "type": "bidirectional", "stops": ["Darga", "Shaikpet", "Tolichowki", "Mehdipatnam", "Retibowli"] },
+    { "id": "46L", "type": "bidirectional", "stops": ["Mehdipatnam", "Retibowli", "Lakdikapul", "Masab Tank", "Khairatabad"] },
+    { "id": "5K", "type": "bidirectional", "stops": ["Koti", "Nampally", "Lakdikapul", "Tolichowki", "Shaikpet"] },
+    { "id": "49M", "type": "bidirectional", "stops": ["Mehdipatnam", "Masab Tank", "Nampally", "Koti", "Abids", "Himayatnagar", "Narayanguda"] },
+    { "id": "10H", "type": "unidirectional", "stops": ["Koti", "Abids", "Himayatnagar", "Narayanguda", "Chikkadpally", "RTC X Roads", "Musheerabad", "Tank Bund", "Necklace Road", "Khairatabad", "Punjagutta", "Ameerpet"] }
+  ],
+  "landmarks": [
+    { "name": "Minerva Suite", "aliases": ["Minerva Suites", "Minerva suit", "Minarva Suite", "मिनर्वा सुइट", "మినర్వా సూట్", "منروا سوئٹ"], "stop": "Tolichowki", "m": 250 },
+    { "name": "Darga Heritage Gate", "stop": "Darga", "m": 180 },
+    { "name": "Shaikpet Community Hall", "stop": "Shaikpet", "m": 200 },
+    { "name": "Mehdipatnam Market", "stop": "Mehdipatnam", "m": 300 },
+    { "name": "Retibowli Sports Ground", "stop": "Retibowli", "m": 350 },
+    { "name": "Lakdikapul City Library", "stop": "Lakdikapul", "m": 250 },
+    { "name": "Masab Tank Art Centre", "stop": "Masab Tank", "m": 300 },
+    { "name": "Nampally Exhibition Gate", "stop": "Nampally", "m": 400 },
+    { "name": "Koti Central Market", "stop": "Koti", "m": 200 },
+    { "name": "Abids Book House", "stop": "Abids", "m": 150 },
+    { "name": "Himayatnagar Science Centre", "stop": "Himayatnagar", "m": 350 },
+    { "name": "Ameerpet Training Plaza", "stop": "Ameerpet", "m": 300 }
+  ],
+  "aliases": {
+    "Koti": ["कोटी", "కోఠి", "کوٹھی"],
+    "Mehdipatnam": ["मेहदीपट्टनम", "మెహదీపట్నం", "مہدی پٹنم", "mehdi patnam"],
+    "Tolichowki": ["टोली चौकी", "టోలిచౌకి", "ٹولی چوکی", "toli chowki"],
+    "Nampally": ["नामपल्ली", "నాంపల్లి", "نامپلی"],
+    "Abids": ["एबिड्स", "అబిడ్స్"],
+    "Ameerpet": ["अमीरपेट", "అమీర్పేట్"]
+  }
+}
